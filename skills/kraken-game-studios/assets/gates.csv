@@ -1,0 +1,6 @@
+gate,build,required,status,evidence
+launch,BUILD_ID,yes,untested,
+loop,BUILD_ID,yes,untested,
+retry,BUILD_ID,yes,untested,
+performance,BUILD_ID,no,untested,
+network,BUILD_ID,no,untested,

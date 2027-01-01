@@ -1,0 +1,7 @@
+interface:
+  display_name: Kraken Game Studios
+  short_description: Coordinate 60 game studio roles to build, model and test games
+  default_prompt: Use $kraken-game-studios to plan my game, assign modeling and coding
+    to available agents, integrate a playable slice and verify it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg

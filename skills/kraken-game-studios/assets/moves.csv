@@ -1,0 +1,4 @@
+move,windup,active,recovery,damage,feedback_tick
+Quick,6,4,14,25,6
+Sweep,13,8,21,55,14
+Slam,23,7,32,100,23

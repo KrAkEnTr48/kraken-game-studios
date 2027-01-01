@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09121b">
+<title>Kraken Game Studios · Open-source game development skill</title>
+<meta name="description" content="Plan, model, build and test games with a free MIT-licensed skill for ChatGPT and Codex. Try an arcade game, explore 60 roles and inspect a real 3D asset.">
+<meta property="og:title" content="Kraken Game Studios">
+<meta property="og:description" content="An open-source game development skill. Try the demo or download the toolkit.">
+<meta property="og:image" content="https://kraken-game-studios.cottonbarn513.chatgpt.site/media/harbor.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="./media/k.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./media/harbor.jpg" as="image">
+<script src="./roster.js" defer></script><script src="./main.js" defer></script><script src="./tidal.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#home" data-tr="İçeriğe geç">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="#home"><img alt="" width="42" height="42" src="./media/k.svg">KRAKEN<span>STUDIOS</span></a>
+<nav><a href="#workshop" data-tr="Model atölyesi">Workshop</a><a href="#team" data-tr="Ekip">Roles</a><a href="#install" data-tr="Kurulum">Install</a></nav>
+<div class="langs" aria-label="Language / Dil"><button lang="en" id="english">EN</button><button lang="tr" id="turkish">TR</button></div>
+<a class="source" href="https://github.com/KrAkEnTr48/kraken-game-studios">GitHub</a>
+</div></header>
+<main id="home">
+<section class="wrap hero">
+<div class="pitch">
+<div class="eyebrow" data-tr="Açık kaynak oyun geliştirme aracı">Open-source game development skill</div>
+<h1>Kraken<br><span>Game Studios</span></h1>
+<p class="lede" data-tr="Oyun fikrini oynanabilir bir prototipe dönüştür. ChatGPT ve Codex ile planı hazırla, modelleri üret ve oyunu test et.">Take a game idea to a playable prototype. Plan the work, build original assets and test the result with ChatGPT and Codex.</p>
+<div class="actions">
+<a class="btn" href="./kraken-game-studios.zip" download>
+<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M3 16v5h18v-5"/></svg>
+<span data-tr="Ücretsiz indir">Get the skill</span></a>
+<a class="btn ghost demo" href="./demo.html"><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2v16l14-8Z" fill="currentColor"/></svg><span data-tr="Demoyu oyna">Play the demo</span></a>
+</div>
+<div class="after"><span data-tr="Sürüm 2.0.0">Version 2.0.0</span><i></i><a href="./license.txt" data-tr="MIT lisansı">MIT license</a><i></i><a href="#install" data-tr="Nasıl kurulur?">How to install</a></div>
+</div>
+<figure class="scene">
+<img width="1431" height="1060" src="./media/harbor.jpg" fetchpriority="high" alt="Low-poly patrol boat with an orange deck and scouting drone" data-alt="Turuncu güverteli devriye teknesi ve keşif dronu">
+<figcaption><span class="focus"></span><span data-tr="Blender sahnesi">Blender scene</span><b data-tr="Liman devriyesi">Harbor patrol</b></figcaption>
+</figure>
+</section>
+<div class="band"><div class="wrap metrics">
+<div><strong>60</strong><span data-tr="uzmanlık rolü">specialist roles</span></div>
+<div><strong>10</strong><span data-tr="departman">departments</span></div>
+<div><strong>8</strong><span data-tr="Python aracı">Python tools</span></div>
+<div class="engine"><span data-tr="Proje desteği">Project guidance</span><b>Unity · Unreal · Godot · Roblox · Web</b></div>
+</div></div>
+<section class="wrap block split" id="workshop">
+<div class="viewer">
+<div class="over"><span> TIDAL.GLB </span><span data-tr="Sürükleyerek döndür">Drag to rotate</span></div>
+<canvas id="viewer" width="800" height="600" aria-label="Tidal 3D"></canvas>
+<p hidden id="modelFail" data-tr="Önizleme yüklenemedi. GLB dosyasını indirerek modeli inceleyebilirsin.">Preview unavailable. Download the GLB to inspect the model.</p>
+<div class="play"><button id="spin" aria-pressed="true" aria-label="Playback / Oynatma"><span class="pause">Ⅱ</span><span class="resume">▶</span></button><label for="lid" data-tr="Kapak">Lid</label><input type="range" min="0" max="100" value="50" id="lid" aria-label="Lid angle / Kapak açısı"><output for="lid" id="lidvalue">53°</output></div>
+</div>
+<div>
+<div class="eyebrow" data-tr="Atölyeden">From the workshop</div>
+<h2 data-tr="Bir sandık, dört uzman.">One crate.<br> Four specialists.</h2>
+<p data-tr="Planlayıcı 1.500 üçgenlik bir sınır koydu. Sanat yönetmeni balina kuyruğu amblemini seçti. Modelleme ajanı sandığı Blender’da üretti. Bağımsız bir denetçi dosyayı yeniden açıp menteşeyi kontrol etti.">A planner set a 1,500-triangle budget. An art director chose a whale-tail emblem. A modeler built the chest in Blender. An independent reviewer reimported it and checked the hinge.</p>
+<p data-tr="Ekrandaki model, üretilen GLB dosyasından geliyor. Kapağı kaydırıcıyla hareket ettir.">The viewer reads the exported GLB. Scrub the lid to inspect the motion yourself.</p>
+<dl>
+<div><dt data-tr="Üçgen">Triangles</dt><dd data-tr="1.472">1,472</dd></div>
+<div><dt data-tr="Açılma açısı">Travel</dt><dd>105°</dd></div>
+<div><dt data-tr="Animasyon">Animation</dt><dd>1 s</dd></div>
+</dl>
+<a class="line" href="./Tidal.glb" download data-tr="Tidal modelini indir · GLB">Download Tidal · GLB</a>
+</div></section>
+<section class="strip" id="team"><div class="wrap block">
+<div class="eyebrow" data-tr="Görev dağılımı">Production roles</div>
+<h2 data-tr="Ekibini seç.">Choose your crew.</h2>
+<p class="intro" data-tr="Oyununa uygun rolleri seç. Ajanların aynı anda kaç görev yürütebildiğini kullandığın ortam belirler. Alt ajan desteği yoksa tek asistan işleri sırayla yapabilir.">Explore the roles your game needs. Your host sets the number of agents that can work in parallel. Without subagents, one assistant can work through the tasks in sequence.</p>
+<div id="teams" class="teamlist"></div>
+<div class="deck"><div id="roles"></div>
+<article id="person" aria-live="polite">
+<div id="code"></div><h3 id="name"></h3><p id="job"></p>
+<h4 data-tr="Kabul ölçütü">Acceptance check</h4><p id="proof"></p>
+<button class="btn ghost" id="rolecopy" data-tr="Görevi kopyala">Copy task</button>
+</article></div>
+</div></section>
+<section id="install" class="wrap block">
+<div class="eyebrow" data-tr="Başlangıç">Getting started</div>
+<h2 data-tr="Kur ve ilk işi ver.">Install and start a project.</h2>
+<div class="installgrid">
+<div>
+<div class="switch"><button id="chat">ChatGPT</button><button id="codex">Codex</button><button id="local" data-tr="Yerel araçlar">Local tools</button></div>
+<div id="instructions" aria-live="polite"></div>
+<p class="sub" data-tr="Skill ve örnekler ücretsizdir. ChatGPT’de skill yükleme desteği ürüne, plana ve çalışma alanı izinlerine bağlıdır. Ek hizmetlerin kendi ücretleri olabilir.">The skill and examples are free. ChatGPT skill uploads depend on the product, plan and workspace settings. External services may charge separately.</p>
+<a href="./kraken-game-studios.zip" class="btn" download data-tr="Kurulum ZIP’ini indir">Download skill ZIP</a>
+</div>
+<div class="sample">
+<h4 data-tr="İlk görev">First assignment</h4>
+<pre id="prompt"></pre>
+<button id="promptcopy" class="btn ghost" data-tr="Komutu kopyala">Copy prompt</button>
+</div>
+</div>
+<div class="resources"><a href="https://kraken-game-studios.cottonbarn513.chatgpt.site/kraken-game-studios-source.zip" download data-tr="Kaynak kod">Source code</a>
+<a href="./SHA256SUMS.txt">SHA-256</a>
+<a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt" data-tr="ChatGPT belgeleri">ChatGPT documentation</a>
+<a href="https://developers.openai.com/codex/skills/" data-tr="Codex belgeleri">Codex documentation</a>
+<a href="./license.txt" data-tr="Lisans">License</a></div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2027 Kraken Studios</span><span data-tr="Bağımsız bir projedir. OpenAI ile resmi bir bağlantısı yoktur.">An independent project. No affiliation with OpenAI.</span></div></footer>
+<dialog id="manual"><button id="close" aria-label="Close / Kapat">×</button><label for="fallback" data-tr="Metni seçip kopyala.">Select and copy the text.</label><textarea id="fallback" rows="8" readonly></textarea></dialog>
+</body>
+</html>
